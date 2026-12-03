@@ -4,7 +4,7 @@
 
 
 /* =========================
-   OCTOBER / HALLOWEEN BACKGROUND
+   CHRISTMAS BACKGROUND
 ========================= */
 
 body {
@@ -12,9 +12,9 @@ body {
 }
 
 
-/* Full-page Halloween icon pattern */
+/* Full-page Christmas icon pattern */
 
-.halloween-pattern {
+.christmas-pattern {
     position: fixed;
     inset: 0;
     width: 100%;
@@ -28,15 +28,15 @@ body {
     pointer-events: none;
     overflow: hidden;
 
-    color: rgba(178, 34, 34, 0.09);
+    color: rgba(0, 92, 185, 0.09);
 
     transform: rotate(-4deg) scale(1.08);
 }
 
 
-/* Individual Halloween icons */
+/* Individual Christmas icons */
 
-.halloween-pattern div {
+.christmas-pattern div {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -49,22 +49,22 @@ body {
 
 /* Slightly vary the icon sizes */
 
-.halloween-pattern div:nth-child(3n) {
+.christmas-pattern div:nth-child(3n) {
     font-size: 25px;
 }
 
-.halloween-pattern div:nth-child(4n) {
+.christmas-pattern div:nth-child(4n) {
     font-size: 35px;
 }
 
-.halloween-pattern div:nth-child(7n) {
+.christmas-pattern div:nth-child(7n) {
     font-size: 28px;
 }
 
 
 /* Keep the actual website above the pattern */
 
-body > *:not(.halloween-pattern) {
+body > *:not(.christmas-pattern) {
     position: relative;
     z-index: 1;
 }
@@ -74,14 +74,10 @@ body > *:not(.halloween-pattern) {
    SUPER BOWL LOGO
 ========================= */
 
-.superbowl-logo img{
-
-width:220px;
-
-max-width:80%;
-
-margin-bottom:20px;
-
+.superbowl-logo img {
+    width: 220px;
+    max-width: 80%;
+    margin-bottom: 20px;
 }
 
 
@@ -89,10 +85,8 @@ margin-bottom:20px;
    HERO SUBTITLE
 ========================= */
 
-.hero h2{
-
-    color:#222;
-
+.hero h2 {
+    color: #222;
 }
 
 
@@ -112,18 +106,18 @@ margin-bottom:20px;
    MOBILE — CARD ARROWS
 ========================= */
 
-@media(max-width:700px){
+@media(max-width:700px) {
 
-    .card{
-        position:relative;
+    .card {
+        position: relative;
     }
 
-    .card .arrow{
-        position:absolute;
-        right:20px;
-        top:50%;
-        transform:translateY(-50%);
-        margin:0;
+    .card .arrow {
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        margin: 0;
     }
 
 }
